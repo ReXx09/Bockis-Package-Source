@@ -10,4 +10,4 @@ Dieses Repository dient ausschließlich als Paketquelle für Bockis-eDEX Desktop
 
 Die Anwendung lädt den Katalog über:
 
-`https://raw.githubusercontent.com/ReXx09/Bockis-eDEX_-v1.2.5/main/packages/catalog.json`
+`https://raw.githubusercontent.com/ReXx09/Bockis-Package-Source/main/packages/catalog.json`

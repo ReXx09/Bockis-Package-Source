@@ -2,7 +2,7 @@
 
 Dieses Repository enthält die Pakete für Bockis-eDEX Desktop UI. Die Anwendung lädt den Katalog online aus diesem Ordner:
 
-`https://raw.githubusercontent.com/ReXx09/Bockis-eDEX_-v1.2.5/main/packages/catalog.json`
+`https://raw.githubusercontent.com/ReXx09/Bockis-Package-Source/main/packages/catalog.json`
 
 ## Paketstruktur
 
