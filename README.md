@@ -14,3 +14,14 @@ node scripts/catalog.js
 ```
 
 Der [Leitfaden](packages/README.md) beschreibt das Aktualisieren des Katalogs und die Wiederherstellung von „Glut und Eis“.
+
+## Alte Paketverwaltung auf die neue Quelle umstellen
+
+Für eine entpackte `pack-download.js` mit der bisherigen Quelle `ReXx09/Bockis-eDEX-Packs` gibt es eine Migrationshilfe. Der erste Aufruf prüft die Datei, der zweite sichert sie als `pack-download.js.bak` und stellt den Repositorynamen in der Adresse und in den Pfadprüfungen um. Eine vorhandene Sicherung wird nie überschrieben.
+
+```sh
+node scripts/migrate-pack-download.js "/Pfad/zur/pack-download.js"
+node scripts/migrate-pack-download.js "/Pfad/zur/pack-download.js" --write
+```
+
+Der Test der Migrationshilfe nutzt Beispieldateien. Vor der Freigabe müssen die tatsächliche Downloadprüfung und die Pakettests der Anwendung mit dem umgestellten Quellcode laufen.
