@@ -4,11 +4,11 @@
   "packs": [
     {
       "id": "jet-duo",
-      "name": "Glut und Eis",
+      "name": "Tron Ares Fluggeräte",
       "type": "wallpapers",
-      "version": "1.0.0",
-      "size": 6533068,
-      "sha256": "b995269af8be798083a28b90151c9fc3f8b0d847bfe46ccd9dc80a800bd67bfd",
+      "version": "1.0.1",
+      "size": 430,
+      "sha256": "7ff8f918a1c2e1a065295cae2fcf5c50d0c7b0785dade06e95fd92b1b00e0e71",
       "labels": [
         "Glutspur · Nahflug",
         "Polarflug"
