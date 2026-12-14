@@ -1,0 +1,3 @@
+*.bockis-pack -text
+*.png binary
+packages/catalog.json text eol=lf

@@ -1,13 +1,16 @@
 # Bockis-eDEX Paketquelle
 
-Dieses Repository dient ausschließlich als Paketquelle für Bockis-eDEX Desktop UI.
+Der [Online-Katalog](packages/catalog.json) enthält Größen, SHA-256-Prüfsummen und Vorschaubilder für die Paketverwaltung von Bockis-eDEX Desktop UI.
 
-## Inhalt
+Die Anwendung bezieht den Katalog von [ReXx09/Bockis-Package-Source](https://raw.githubusercontent.com/ReXx09/Bockis-Package-Source/main/packages/catalog.json). Paketdateien liegen im selben Verzeichnis wie der Katalog.
 
-- [packages/catalog.json](packages/catalog.json) – Online-Katalog mit Größen- und SHA-256-Prüfung
-- [packages/README.md](packages/README.md) – Paketformat und Erweiterungshinweise
-- Theme-, Icon-, Panel- und Hintergrundpakete im Ordner [packages](packages)
+## Pakete prüfen
 
-Die Anwendung lädt den Katalog über:
+Mit Node.js ab 22.12 im Hauptordner ausführen. Die Prüfung benötigt keine zusätzlichen Abhängigkeiten.
 
-`https://raw.githubusercontent.com/ReXx09/Bockis-eDEX_-v1.2.5/main/packages/catalog.json`
+```sh
+node --test
+node scripts/catalog.js
+```
+
+Der [Leitfaden](packages/README.md) beschreibt das Aktualisieren des Katalogs und die Wiederherstellung von „Glut und Eis“.
