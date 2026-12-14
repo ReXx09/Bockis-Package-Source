@@ -12,7 +12,7 @@ Dieses Repository enthält die Pakete für Bockis-eDEX Desktop UI. Die Anwendung
 
 Enthalten sind aktuell:
 
-- `jet-duo` – Tron-Ares-Fluggeräte / Hintergrundpaket
+- `jet-duo` – Glut und Eis 1.1.0 (10 Hintergründe, 1672 × 941 Pixel)
 - `spectra` – Farb- und Theme-Paket
 - `neon-icons` – Icon-Paket
 - `workspaces` – Panel- und Layout-Presets
