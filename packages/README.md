@@ -1,21 +1,20 @@
-Bockis-eDEX Starterpakete
-=========================
+# Bockis-eDEX-Pakete
 
-Diese Dateien enthalten vier lokale Beispielpakete für die Paketverwaltung.
+Dieses Repository enthält die Pakete für Bockis-eDEX Desktop UI. Die Anwendung lädt den Katalog online aus diesem Ordner:
 
-1. Bockis-eDEX öffnen
-2. Einstellungen > Verwaltung > Pakete wählen
-3. catalog.json aus diesem Ordner öffnen
-4. Ein Paket in der Vorschau auswählen und installieren
-5. Den gewünschten Inhalt mit „Im Entwurf öffnen“ übernehmen
+`https://raw.githubusercontent.com/ReXx09/Bockis-eDEX_-v1.2.5/main/packages/catalog.json`
 
-Die Beispiele sind vollständig offline nutzbar. Es wird kein Netzwerkzugriff benötigt.
+## Paketstruktur
 
-Enthaltene Beispiele
+- `catalog.json` – Katalog mit Version, Dateigröße, SHA-256-Prüfsumme, Labels und Vorschaubildern
+- `*.bockis-pack` – signaturfreie, lokal validierbare JSON-Pakete
+- `*.cover.png` – Katalog-Vorschaubilder
 
-- jet-duo.bockis-pack       Hintergrundszenen mit Glut- und Eis-Motiv
-- spectra.bockis-pack       Drei Farbthemes
-- neon-icons.bockis-pack    Zwei Icon-Sets
-- workspaces.bockis-pack    Drei Panel- und Layout-Presets
+Enthalten sind aktuell:
 
-Die Vorschaubilder neben den Paketdateien sind nur für eine spätere Katalogansicht gedacht. Installiert werden die Inhalte aus den .bockis-pack-Dateien.
+- `jet-duo` – Tron-Ares-Fluggeräte / Hintergrundpaket
+- `spectra` – Farb- und Theme-Paket
+- `neon-icons` – Icon-Paket
+- `workspaces` – Panel- und Layout-Presets
+
+Die Paketverwaltung prüft vor der Installation Dateigröße und SHA-256 gegen den Katalog. Für eigene Erweiterungen bitte eine neue Paket-ID verwenden und den Eintrag in `catalog.json` ergänzen.
